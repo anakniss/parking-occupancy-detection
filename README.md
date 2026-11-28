@@ -18,8 +18,8 @@ Disciplina de Processamento de Imagens — UNIVALI, 2026-02.
 | Relatório parcial da M2 | [docs/relatorio_m2.md](docs/relatorio_m2.md) |
 | Proposta (revisada na M2) | [docs/proposta.md](docs/proposta.md) |
 | Vídeo da M1 | [youtu.be/s6ykhlP6b3k](https://youtu.be/s6ykhlP6b3k) |
-| Vídeo da M2 | *(inserir link do YouTube não listado)* |
-| Vídeo / apresentação da M3 (M3-B) | *(inserir link)* |
+| Vídeo da M2 | [https://youtu.be/2Brs19LeUNQ](https://youtu.be/2Brs19LeUNQ) |
+| Vídeo / apresentação da M3 (M3-B) | [https://youtu.be/lSvwQrRLz3U](https://youtu.be/lSvwQrRLz3U)|
 | Slides da M3 (M3-B) | [docs/apresentacao_m3_final.pdf](docs/apresentacao_m3_final.pdf) |
 
 # Problema investigado
